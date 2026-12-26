@@ -28,3 +28,5 @@
 
 | 03 | Creating a Basic HTTP Server Using Node.js |
 
+| 04 | Building a Basic GraphQL API |
+
