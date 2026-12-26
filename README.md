@@ -1,12 +1,14 @@
 \# FSD Workshop-I Experiments
 
+\# FSD Workshop-I Experiments
+
 
 
 \## Student Details
 
 \- Name: SHUBHAM YADAV
 
-\- Roll Number: 2503203100122
+\- Roll Number: 2500320310122
 
 \- Branch: \[ECE]
 
@@ -21,4 +23,6 @@
 |---|---|
 
 | 01 | Node.js Event-Driven Programming and Event Loop |
+
+| 02 | File CRUD Operations Using Node.js |
 
