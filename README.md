@@ -32,3 +32,5 @@
 
 | 05 | Implementing CRUD Routes Using Node.js HTTP Module |
 
+| 06 | Express Server Serving Multiple HTML Pages |
+
