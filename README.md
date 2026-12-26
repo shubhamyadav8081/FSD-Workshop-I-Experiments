@@ -34,3 +34,5 @@
 
 | 06 | Express Server Serving Multiple HTML Pages |
 
+| 07 | MongoDB Database and Collection Setup |
+
