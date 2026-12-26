@@ -30,3 +30,5 @@
 
 | 04 | Building a Basic GraphQL API |
 
+| 05 | Implementing CRUD Routes Using Node.js HTTP Module |
+
