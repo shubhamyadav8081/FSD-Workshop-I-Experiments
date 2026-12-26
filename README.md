@@ -36,3 +36,5 @@
 
 | 07 | MongoDB Database and Collection Setup |
 
+| 08 | MongoDB CRUD Operations Using mongosh |
+
