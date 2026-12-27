@@ -38,3 +38,7 @@
 
 | 08 | MongoDB CRUD Operations Using mongosh |
 
+| 09 | Developing a REST API Using Express and MongoDB |
+
+
+
