@@ -40,5 +40,7 @@
 
 | 09 | Developing a REST API Using Express and MongoDB |
 
+| 10 | Version Control and GitHub Submission |
+
 
 
